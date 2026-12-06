@@ -21,3 +21,4 @@ http://localhost:8000/docs
 ```bash
     docker compose run --rm --build web pytest tests/ -v
 ```
+![](screenshots/6qq3BYXcwCt3lmxMe_ZgklLQbKE-GwpLLnwOJqL8enQTNpA0PcNoT9DTcstiMg7P7P5p35iDrmd8MFFH45mvuwHSmvrkjw.jpg)

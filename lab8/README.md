@@ -22,3 +22,4 @@ Nginx в роли reverse proxy с поддержкой HTTPS, раздачей 
 - Разрешены запросы только с конкретных origins (`https://localhost`, `http://localhost:8080`).
 - Запрещено использование wildcard `*` для безопасности.
 
+![](screenshots/lgSk1eB2yIlmVijgE0cv62v-MApabVaCUBo8SJIk9LcA4D-Es3l-u0q2Hb8okzux27yD8O9mBWBNuiBivqsRiv_e.jpg)

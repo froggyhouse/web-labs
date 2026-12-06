@@ -11,3 +11,6 @@ REST API для User с валидацией полей, бизнес-прави
 - Email уникален (409 при дубле)
 - Лимит 100 пользователей (422 при превышении)
 - admin@example.com нельзя удалить (422)
+
+![](screenshots/4s52YhLXHjuGfDX7_rIwEpQkJ-XOUKdjjLH_QuVAsV2Oz1rc8HEHlWlbyyJ01WuLPKLr0gNGHsa3qJ96hWldh_y4ratADw.jpg)
+![](screenshots/XNOmLc1a8_IOBJQpMjYf2H_9ZyCXW0MMiQM37EMC6y1Zpa0SQxGpinIWLJ2Jhy6LaXjBQLr8LD_2HdkaJD-iidGq.jpg)
