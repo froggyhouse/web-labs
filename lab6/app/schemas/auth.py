@@ -1,0 +1,19 @@
+from pydantic import BaseModel, EmailStr, Field
+
+class Token(BaseModel):
+    access_token: str
+    token_type: str = "bearer"
+
+class UserRegister(BaseModel):
+    name: str = Field(..., min_length=2, max_length=50)
+    email: EmailStr
+    age: int = Field(..., ge=18, le=120)
+    password: str = Field(..., min_length=8, max_length=72)
+
+class UserProfile(BaseModel):
+    model_config = {"from_attributes": True}
+    id: int
+    name: str
+    email: str
+    age: int
+    is_active: bool
