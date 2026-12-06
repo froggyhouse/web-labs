@@ -1,0 +1,15 @@
+services:
+  web:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=sqlite:///./data/lab7.db
+      - MAX_USERS=100
+      - PROTECTED_EMAILS=admin@example.com
+      - LOG_LEVEL=INFO
+    volumes:
+      - db_data:/app/data
+      - .:/app
+volumes:
+  db_data:
